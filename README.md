@@ -1,75 +1,25 @@
-# Nuxt Minimal Starter
+# Betwixt
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Prediction market intelligence. Betwixt pulls live Polymarket data and shows prices, order books and price history, with AI-written insights for each market.
 
-## Setup
+**Live:** https://betwixt-bice.vercel.app
 
-Make sure to install dependencies:
+## Features
+
+- Market list with category filters
+- Market detail page with outcome prices, stats, order book and a price-history chart
+- AI insights for a market, generated server-side with Groq (Llama 3.3 70B)
+- Light and dark mode
+
+## Tech stack
+
+Nuxt 4 · Vue 3 · TypeScript · Tailwind CSS · Chart.js · Groq
+
+## Run locally
+
+Set the Groq API key in your environment, then:
 
 ```bash
-# npm
 npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
-
-## Production
-
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
